@@ -6,6 +6,11 @@
 
 One line: the funniest excuse for sleeping through an alarm (at most 140 characters), written by `main.py` to `/output/entry.txt`. The dream snooze button, tragically, works.
 
+## Why it lands
+
+The excuse is airtight in dream logic: the alarm was answered, the snooze
+worked, and a more competent dream-self even handled the coffee.
+
 ## Run it
 
 ```sh

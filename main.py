@@ -14,7 +14,7 @@ LINE = (
 
 
 def main():
-    # The dream snooze button, tragically, works.
+    # The dream snooze button, tragically, works every time.
     assert 1 <= len(LINE) <= 140, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
